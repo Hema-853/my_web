@@ -1,0 +1,2 @@
+<?php
+add function add
